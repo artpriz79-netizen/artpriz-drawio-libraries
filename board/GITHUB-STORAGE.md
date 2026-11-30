@@ -1,0 +1,8 @@
+# ArtPriz Board — GitHub storage
+
+1. Create a separate **private** GitHub repository named `artpriz-board-data`. Initialize with a README.
+2. Create a fine-grained personal access token at https://github.com/settings/personal-access-tokens/new. Select only the private repository; grant **Contents: Read and write**. Set an expiration. Never paste the token into chat, commit it, or put it in a URL.
+3. Open ArtPriz Board, export a local backup, click **GitHub**, enter the repository name and token into the masked field. The token stays in the memory of the current browser tab. Reconnect after reopening the page.
+4. After confirming the first save, the application creates `board-data/data/board.json` and a daily snapshot under `board-data/backups/YYYY-MM-DD.json` in the private repository. Images and documents are embedded in JSON. No user data is committed to this public application repository by this feature.
+
+The local board remains usable offline. Cloud autosave runs after 30 seconds without changes while connected. Remote updates are checked once a minute while the page is open. Concurrent edits are not merged; a conflict stops writes until the user exports local changes and loads the remote version. Use GitHub repository access settings to manage collaborators. Each user needs their own appropriate token. Version history displays the latest 30 commits to the board file. A daily snapshot is created on the first successful backup on that day while the board is open and connected, not as an unattended job. The app allows attachments up to 2 MB per file and limits the cloud JSON to 8 MB; the browser's localStorage quota can be smaller. Export regularly. Do not put sensitive data into a public repository or make the storage repository public later.
