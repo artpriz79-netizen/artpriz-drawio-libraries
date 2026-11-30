@@ -1,6 +1,6 @@
 # ArtPriz Board — GitHub storage
 
-1. Create a separate **private** GitHub repository named `artpriz-board-data`. Initialize with a README.
+1. Create a separate **private** GitHub repository named `artpriz-board-data.`. Initialize with a README.
 2. Create a fine-grained personal access token at https://github.com/settings/personal-access-tokens/new. Select only the private repository; grant **Contents: Read and write**. Set an expiration. Never paste the token into chat, commit it, or put it in a URL.
 3. Open ArtPriz Board, export a local backup, click **GitHub**, enter the repository name and token into the masked field. The token stays in the memory of the current browser tab. Reconnect after reopening the page.
 4. After confirming the first save, the application creates `board-data/data/board.json` and a daily snapshot under `board-data/backups/YYYY-MM-DD.json` in the private repository. Images and documents are embedded in JSON. No user data is committed to this public application repository by this feature.
